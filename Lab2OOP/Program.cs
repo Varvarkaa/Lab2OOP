@@ -6,7 +6,7 @@ namespace Lab2OOP
     {
         static void Main(string[] args)
         {
-            Archer archer = new Archer(1, "Робин Гуд", 10, 10, 100.0f);
+            Archer archer = new Archer(1, "Лучник", 10, 10, 100.0f);
             Fort fort = new Fort(2, "Каменная стена", 50, 50);
             MobileHome mobileHome = new MobileHome(3, "Фургон", 20, 20);
 
